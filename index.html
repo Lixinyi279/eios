@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Electronic Intelligence OS</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="rail">
+      <div class="rail-brand">
+        <div class="brand-badge">EI</div>
+        <div>
+          <div class="brand-title">Electronic Intelligence OS</div>
+          <div class="brand-sub">电子信息学业 · 科研 · 工程智能系统</div>
+        </div>
+      </div>
+      <nav id="nav" class="nav"></nav>
+      <div class="rail-foot">
+        <button id="resetProgress" class="ghost-btn">重置进度</button>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="main-head">
+        <div>
+          <div class="crumb">EIOS / <span id="crumb">今天</span></div>
+          <h1 id="pageTitle">今天想学什么？</h1>
+        </div>
+        <button id="favoriteBtn" class="soft-btn">我的收藏 <span id="favCount">0</span></button>
+      </header>
+      <div id="view" class="view"></div>
+    </main>
+  </div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
